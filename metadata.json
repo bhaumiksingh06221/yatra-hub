@@ -1,0 +1,6 @@
+{
+  "name": "Pinnacle Himalayas Tourism",
+  "description": "Responsive tourism portal for Himachal Pradesh & Uttarakhand featuring hotels, homestays, tour operators, transport hire, festivals, and travel guides.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
